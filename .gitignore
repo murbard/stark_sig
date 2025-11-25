@@ -1,0 +1,14 @@
+# Scarb
+target/
+
+# Python
+__pycache__/
+*.pyc
+
+# Benchmark Artifacts
+stone_proof.json
+cairo_pie.zip
+install_stone.sh
+
+# Stone Prover (if local)
+.stone/

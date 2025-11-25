@@ -1,0 +1,23 @@
+[package]
+name = "zk_sig"
+version = "0.1.0"
+edition = "2024_07"
+
+[cairo]
+enable-gas = false
+
+[dependencies]
+cairo_execute = "2.13.1"
+# For a plain Cairo executable you don't need the starknet crate.
+
+[[target.executable]]
+name = "sig_program"
+function = "zk_sig::main_sig"
+
+[[target.executable]]
+name = "hasher"
+function = "zk_sig::hasher::main"
+
+[[target.executable]]
+name = "benchmark_runner"
+function = "zk_sig::benchmark_runner::main"
